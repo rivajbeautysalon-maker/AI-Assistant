@@ -64,6 +64,7 @@ _Populate as you build — explicit user instructions worth remembering across s
 
 - Next.js 15.1.0 is blocked by Replit's package firewall (deprecated). Use `^15.3.0`.
 - The dev script must use `${PORT:-5000}` syntax (not `$PORT`) — pnpm doesn't inject the artifact env var when the var is unset.
+- **Workflow revert fix (permanent)**: After every checkpoint, Replit re-applies the `react-vite` integrated skill template which resets the package.json `dev` script back to Vite. The permanent fix is `artifact.toml` `[services.development] run` using `pnpm --filter @workspace/portfolio exec next dev -p 5000 -H 0.0.0.0` — this calls `next` directly via `exec`, bypassing `pnpm run dev` and the package.json script entirely.
 - 3D scenes fail silently in screenshot/test environments (no WebGL GPU). They work correctly in real browsers.
 - Framer Motion card animations start at `opacity: 0` — screenshot tools capture the initial frame, making cards look invisible. This is expected.
 - Admin layout applies to ALL `/admin/*` routes including login — auth guard must live in middleware, not the layout.

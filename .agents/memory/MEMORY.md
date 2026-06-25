@@ -1,0 +1,1 @@
+- [Portfolio workflow revert fix](portfolio-workflow-revert.md) — react-vite skill resets package.json dev script to Vite after every checkpoint; fix is exec next dev directly in artifact.toml.

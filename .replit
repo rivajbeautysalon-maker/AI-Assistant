@@ -29,7 +29,7 @@ outputType = "webview"
 
 [[workflows.workflow.tasks]]
 task = "shell.exec"
-args = "pnpm --filter @workspace/portfolio run dev"
+args = "pnpm --filter @workspace/portfolio exec next dev -p 5000 -H 0.0.0.0"
 waitForPort = 5000
 
 [agent]
