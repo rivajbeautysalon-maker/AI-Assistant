@@ -1,0 +1,583 @@
+Use the following prompt directly in Replit AI, Replit Agent, or any AI coding assistant:
+
+---
+
+# MASTER PROMPT
+
+Build a **production-ready premium portfolio web application** using modern web technologies with a luxury, award-winning design quality comparable to Awwwards-winning websites.
+
+## Tech Stack
+
+Frontend:
+
+* Next.js 15 (App Router)
+* TypeScript
+* Tailwind CSS
+* Framer Motion
+* Three.js
+* React Three Fiber
+* Drei
+* GSAP
+* Lenis Smooth Scroll
+* Shadcn UI
+* Radix UI
+* Lucide Icons
+
+Backend:
+
+* Next.js Server Actions
+* MongoDB Atlas
+* Mongoose
+
+Authentication:
+
+* NextAuth/Auth.js
+* JWT Sessions
+* Protected Admin Routes
+* Role-based Access Control
+
+Other Libraries:
+
+* React Hook Form
+* Zod Validation
+* React Query / TanStack Query
+* Zustand
+* Cloudinary
+* Nodemailer
+* MDX Editor
+* Rehype Prism
+* Remark GFM
+* Date-fns
+
+SEO:
+
+* Dynamic Metadata
+* Open Graph
+* Twitter Cards
+* Sitemap
+* Robots.txt
+* Structured Data
+
+Deployment:
+
+* Vercel
+* MongoDB Atlas
+* Cloudinary
+
+---
+
+# PROJECT GOAL
+
+Create an ultra-modern premium portfolio website with cinematic animations, immersive 3D experiences, smooth scrolling, micro-interactions, and a complete admin dashboard that allows non-technical users to edit all content without touching code.
+
+The website should feel like a blend of:
+
+* Apple
+* Stripe
+* Linear
+* Framer
+* Awwwards-winning agency websites
+
+---
+
+# DESIGN REQUIREMENTS
+
+Create a luxury design system:
+
+Typography:
+
+* Modern premium fonts
+* Large bold headings
+* Perfect spacing
+* Responsive typography
+
+Color System:
+
+* Dark Theme
+* Light Theme
+* Theme Switcher
+* Premium gradients
+* Glassmorphism
+* Subtle glow effects
+
+Animations:
+
+* Smooth page transitions
+* Scroll-triggered animations
+* Text reveal animations
+* Parallax effects
+* Mouse-follow interactions
+* Hover effects
+* Section entrance animations
+* Magnetic buttons
+* Loading animations
+
+Performance:
+
+* Lighthouse Score 95+
+* Optimized Assets
+* Lazy Loading
+* Code Splitting
+
+---
+
+# 3D EXPERIENCE
+
+Use Three.js and React Three Fiber extensively.
+
+Create:
+
+1. Hero Section
+
+   * Interactive 3D scene
+   * Floating objects
+   * Dynamic lighting
+   * Camera movement
+
+2. About Section
+
+   * Animated 3D timeline
+
+3. Services Section
+
+   * Interactive 3D cards
+
+4. Work Section
+
+   * 3D project showcase
+
+5. Contact Section
+
+   * Animated 3D environment
+
+6. Background Effects
+
+   * Particles
+   * Floating geometry
+   * Mouse reactive elements
+
+All 3D models must be optimized and responsive.
+
+---
+
+# WEBSITE PAGES
+
+## Home
+
+Sections:
+
+### Hero
+
+* Full-screen hero
+* 3D background
+* Animated headline
+* CTA buttons
+* Social links
+* Scroll indicator
+
+### About Preview
+
+### Services Preview
+
+### Featured Work
+
+### Testimonials
+
+### Blog Preview
+
+### Contact CTA
+
+---
+
+## About Page
+
+Include:
+
+* Story
+* Experience Timeline
+* Skills
+* Certifications
+* Achievements
+* Education
+* Statistics
+* Download Resume Button
+
+Admin Editable
+
+---
+
+## Work Page
+
+Portfolio System
+
+Features:
+
+* Categories
+* Filters
+* Search
+* Tags
+* Featured Projects
+* Project Details Pages
+* Image Gallery
+* Video Embeds
+* Technologies Used
+* Live Demo Link
+* GitHub Link
+
+Admin Editable
+
+---
+
+## Services Page
+
+Features:
+
+* Service Cards
+* Pricing Packages
+* Process Timeline
+* FAQ Section
+
+Admin Editable
+
+---
+
+## Blog Page
+
+Modern blog CMS.
+
+Features:
+
+* Rich Text Editor
+* MDX Support
+* Categories
+* Tags
+* Featured Posts
+* Related Posts
+* Search
+* Reading Time
+* Table of Contents
+
+Code Block Features:
+
+* Syntax Highlighting
+* Colored Code Blocks
+* Copy Button
+* Multiple Languages
+* Line Numbers
+
+Admin Editable
+
+---
+
+## Contact Page
+
+Features:
+
+* Contact Form
+* Form Validation
+* Email Notifications
+* Google Maps Embed
+* Social Links
+
+Submissions stored in MongoDB.
+
+---
+
+# ADMIN DASHBOARD
+
+Create a secure admin panel.
+
+Route:
+
+/admin
+
+Authentication Required.
+
+Features:
+
+## Dashboard
+
+* Analytics
+* Visitors
+* Content Overview
+
+## Hero Manager
+
+Edit:
+
+* Headline
+* Subtitle
+* CTA Buttons
+* Background Settings
+* 3D Assets
+
+## About Manager
+
+Edit:
+
+* Bio
+* Skills
+* Timeline
+* Resume
+
+## Projects Manager
+
+CRUD:
+
+* Create
+* Read
+* Update
+* Delete
+
+Upload:
+
+* Images
+* Videos
+
+## Services Manager
+
+CRUD Operations
+
+## Blog Manager
+
+Features:
+
+* Rich Editor
+* Drafts
+* Publish
+* Categories
+* Tags
+
+## Contact Manager
+
+View:
+
+* Messages
+* Status
+
+## Media Manager
+
+Upload:
+
+* Images
+* Videos
+* Documents
+
+Use Cloudinary.
+
+## Site Settings
+
+Manage:
+
+* SEO
+* Logo
+* Theme
+* Social Links
+* Contact Information
+
+Everything should be editable through the admin panel.
+
+No hardcoded content.
+
+---
+
+# DATABASE STRUCTURE
+
+Create MongoDB schemas for:
+
+* Users
+* Projects
+* Services
+* Blog Posts
+* Categories
+* Tags
+* Contact Messages
+* Testimonials
+* Skills
+* Site Settings
+* Media Assets
+
+Use Mongoose.
+
+---
+
+# SECURITY
+
+Implement:
+
+* JWT Authentication
+* Password Hashing (bcrypt)
+* Protected Routes
+* Rate Limiting
+* CSRF Protection
+* Input Sanitization
+* XSS Protection
+* Environment Variables
+* Secure API Routes
+
+Production Ready Security.
+
+---
+
+# RESPONSIVENESS
+
+Support:
+
+* Mobile
+* Tablet
+* Laptop
+* Desktop
+* Ultra-wide Screens
+
+Perfect responsive behavior.
+
+---
+
+# SEO
+
+Implement:
+
+* Dynamic Metadata
+* Structured Data
+* Open Graph
+* Twitter Cards
+* Sitemap
+* Robots.txt
+* Canonical URLs
+
+---
+
+# PROJECT STRUCTURE
+
+Follow enterprise-level folder architecture.
+
+Use:
+
+* Clean Code
+* Reusable Components
+* Modular Architecture
+* Type Safety
+
+---
+
+# DELIVERABLES
+
+Generate:
+
+1. Complete Next.js Source Code
+2. MongoDB Models
+3. API Routes
+4. Admin Dashboard
+5. Authentication System
+6. Three.js Components
+7. Framer Motion Animations
+8. Cloudinary Integration
+9. SEO Setup
+10. Deployment Configuration
+
+---
+
+# VERCEL DEPLOYMENT GUIDE
+
+After generating the project, also provide:
+
+## Step 1: MongoDB Atlas
+
+* Create Atlas Cluster
+* Create Database User
+* Whitelist Access
+* Get Connection String
+
+Example:
+
+```env
+MONGODB_URI=your_mongodb_connection_string
+```
+
+---
+
+## Step 2: Cloudinary
+
+Create account.
+
+Add:
+
+```env
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+```
+
+---
+
+## Step 3: Authentication
+
+```env
+AUTH_SECRET=
+AUTH_URL=
+```
+
+Generate secure secret.
+
+---
+
+## Step 4: Environment Variables
+
+Create:
+
+```env
+MONGODB_URI=
+AUTH_SECRET=
+AUTH_URL=
+CLOUDINARY_CLOUD_NAME=
+CLOUDINARY_API_KEY=
+CLOUDINARY_API_SECRET=
+EMAIL_SERVER=
+EMAIL_USER=
+EMAIL_PASSWORD=
+```
+
+---
+
+## Step 5: Push to GitHub
+
+```bash
+git init
+git add .
+git commit -m "Initial Commit"
+git branch -M main
+git remote add origin YOUR_REPO_URL
+git push -u origin main
+```
+
+---
+
+## Step 6: Deploy to Vercel
+
+* Import GitHub Repository
+* Add Environment Variables
+* Deploy
+
+---
+
+## Step 7: Configure Domain
+
+* Add custom domain
+* Configure DNS
+* Enable HTTPS
+
+---
+
+## Step 8: Production Optimizations
+
+Enable:
+
+* Image Optimization
+* Compression
+* Edge Functions
+* Analytics
+* Monitoring
+
+---
+
+Generate the entire application as production-ready code with no placeholders, premium animations, modern UI/UX, enterprise architecture, and complete documentation. The code should be ready for deployment on Vercel immediately after adding environment variables.
